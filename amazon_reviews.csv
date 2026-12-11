@@ -1,0 +1,12 @@
+
+review,sentiment
+"This product is excellent and amazing",positive
+"I really love this product",positive
+"Very good quality and worth buying",positive
+"Excellent performance and fast delivery",positive
+"I am happy with this purchase",positive
+"Terrible product and poor quality",negative
+"Very bad experience and disappointed",negative
+"Product stopped working quickly",negative
+"Waste of money and poor performance",negative
+"I do not recommend this product",negative
